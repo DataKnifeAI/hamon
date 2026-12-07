@@ -1,6 +1,6 @@
-# Fleetshade mock — approval brief
+# Hamon mock — approval brief
 
-**Fleetshade** — a shade over the fleet: watch without commanding.
+**Hamon** — a shade over the fleet: watch without commanding.
 
 Formerly **dioptra**.
 
@@ -8,9 +8,9 @@ Formerly **dioptra**.
 
 | Surface | Intent |
 |---------|--------|
-| Agent infra | visual map: GitHub/GitLab → Fleetshade → Cursor/Hermes → Kubernetes |
+| Agent infra | visual map: GitHub/GitLab → Hamon → Cursor/Hermes → Kubernetes |
 | Kubernetes nodes | Ready / pressure, coarse CPU · mem |
-| Agent health | Cursor (Coder + cloud) and Hermes (coldberth / vLLM) |
+| Agent health | Cursor (Coder + cloud) and Hermes (billet / vLLM) |
 | Issue backlog | GitHub and GitLab issues, top 10 by priority per platform |
 
 ## Mock

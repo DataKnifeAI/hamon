@@ -1,10 +1,10 @@
-# Fleetshade
+# Hamon
 
-![Fleetshade — observe-only agent fleet status board](docs/fleetshade-hero.jpg)
+![Hamon — observe the temper line — do not steer](docs/hamon-hero.jpg)
 
-**Fleetshade** — DataKnife agent-fleet status board. Observe only: measure the fleet, see the angles, do not steer.
+**Hamon** — observe the temper line. Measure the agent fleet; do not steer.
 
-Formerly **dioptra**.
+Formerly **dioptra** / **hamon**.
 
 ## Status
 
@@ -16,18 +16,19 @@ python3 -m http.server 8787 --directory mock
 
 ## Surfaces
 
-1. **Agent infra** — topology of GitHub / GitLab → Fleetshade → Cursor & Hermes → Kubernetes
+1. **Agent infra** — topology of GitHub / GitLab → Inferge → Cursor & Hermes → Kubernetes
 2. **Kubernetes nodes** — Ready / pressure, coarse CPU · mem
-3. **Agent health** — Cursor (Coder + cloud) and Hermes ([coldberth](https://github.com/DataKnifeAI/coldberth) / vLLM)
+3. **Agent health** — Cursor (Coder + cloud) and Hermes ([billet](https://github.com/DataKnifeAI/billet) / vLLM)
 4. **Issue backlog** — GitHub and GitLab issues, top 10 by priority per platform, with total open counts
 
 ## Related
 
 | Project | Role |
 |---------|------|
-| [slashbay](https://github.com/DataKnifeAI/slashbay) | Intake, triage, berth, dispatch |
-| **Fleetshade** | Observe-only status board |
-| [helmrail](https://github.com/DataKnifeAI/helmrail) | Fleet deploy + direct (command) |
+| [tang](https://github.com/DataKnifeAI/tang) | Verify spine |
+| [inferge](https://github.com/DataKnifeAI/inferge) | RSI intake, board, warm workers |
+| **Hamon** | Observe-only status board |
+| [bolster](https://github.com/DataKnifeAI/bolster) | Deploy + direct (command) |
 | [dockfire](https://github.com/DataKnifeAI/dockfire) | Homelab health + admin deep links |
 
 ## License
